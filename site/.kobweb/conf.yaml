@@ -1,0 +1,14 @@
+site:
+  title: "K_site"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/k_site.js"
+      api: "build/libs/k_site.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/k_site.js"
+      siteRoot: ".kobweb/site"
+
+  port: 8080

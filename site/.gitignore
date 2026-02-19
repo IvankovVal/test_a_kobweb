@@ -1,0 +1,6 @@
+# Kobweb ignores
+.kobweb/*
+.build/*
+site/java_pid18608.hprof
+!.kobweb/conf.yaml
+
